@@ -1,0 +1,4 @@
+project_id       = "your-gcp-project-id"
+region           = "us-east4"
+zone             = "us-east4-c"
+enable_deny_http = false # Switch to true for Phase 2 (Task 4-5)
